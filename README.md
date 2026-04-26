@@ -10,16 +10,16 @@ Software Engineering student focused on AI agents, desktop applications, automat
 
 ## Featured Projects
 
-### Trading Desktop App
+### [Trading Desktop App](https://github.com/WindFaculty/appdesktop_trading)
 A desktop application for backtesting trading bots with chart visualization, strategy configuration, and C++ optimized computation.
 
-### AI Desktop Assistant
+### [AI Desktop Assistant](https://github.com/WindFaculty/app_tro_ly)
 A desktop assistant app with a 3D avatar, Unity room, React UI, and local event bridge.
 
-### Multi-Agent Platform
+### [Multi-Agent Platform](https://github.com/WindFaculty/tool-multi-agent-platform)
 A tool platform for experimenting with agent orchestration, task queues, and coding automation.
 
-### Student Exchange Web
+### [Student Exchange Web](https://github.com/WindFaculty/Student-Exchange-Web)
 A student exchange web project built as an academic and portfolio project.
 
 ## Tech Stack
